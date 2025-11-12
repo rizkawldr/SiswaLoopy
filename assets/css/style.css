@@ -1,0 +1,116 @@
+body {
+  background-color: #fff0f6;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  color: #3d2f33;
+}
+
+.title-icon {
+  color: #ff5e94; 
+  margin-right: 5px;
+}
+
+.card {
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(255, 182, 193, 0.3);
+  border: 1px solid #ffb6c1;
+  background-color: #ffffff;
+}
+
+.card-header {
+  background-color: #ff5e94 !important;
+  border-bottom: 1px solid #ff8fb7;
+  color: white;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.btn-primary,
+.btn-success,
+.btn-warning,
+.btn-danger {
+  border: none;
+  border-radius: 8px;
+  transition: 0.2s ease-in-out;
+  font-weight: 500;
+}
+
+.btn-primary {
+  background-color: #ff5e94;
+}
+.btn-primary:hover {
+  background-color: #ff3b80;
+}
+
+.btn-success {
+  background-color: #ff7fa3;
+  color: #fff;
+}
+.btn-success:hover {
+  background-color: #ff6393;
+}
+
+.btn-warning {
+  background-color: #ffb84d;
+  color: #fff;
+}
+.btn-warning:hover {
+  background-color: #ffa726;
+}
+
+.btn-danger {
+  background-color: #ff4d6d;
+}
+.btn-danger:hover {
+  background-color: #ff3355;
+}
+
+.table {
+  font-size: 14px;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table th {
+  background-color: #ffd6e0;
+  color: #3d2f33;
+  font-weight: 600;
+}
+
+.table td {
+  background-color: #fffafc;
+}
+
+.alert-success {
+  background-color: #ffe2eb;
+  color: #4a3f3f;
+  border: 1px solid #ffb6c1;
+}
+
+.alert-warning {
+  background-color: #fff3e0;
+  color: #6b4e33;
+  border: 1px solid #ffcc80;
+}
+
+.alert-danger {
+  background-color: #ffe0e6;
+  color: #5b2c2c;
+  border: 1px solid #ff99aa;
+}
+
+footer {
+  text-align: center;
+  color: #5b4a4a;
+  padding: 10px 0;
+}
+
+a.text-info {
+  color: #ff5e94 !important;
+}
+
+.foto-preview {
+  border-radius: 10px;
+  border: 2px solid #ff8fb7;
+  width: 90px;
+}
